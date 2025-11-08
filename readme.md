@@ -37,7 +37,7 @@ The Path Planner is a core component of an Autonomous Pupil Transport System. It
 ## RQT Graph
 
 <div align="center">
-    <img src="path_planner/Images/rqt.png" height=500, width=800>
+    <img src="Images/rqt.png" height=500, width=800>
 </div>
 
 # 🚗 Hybrid A* Path Planner for Autonomous Shuttle
